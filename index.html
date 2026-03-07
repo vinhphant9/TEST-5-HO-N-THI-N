@@ -139,26 +139,9 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 </head>
 <body>
-    <!-- Form đăng nhập -->
-    <div class="login-container" id="login-form">
-        <h2>Đăng nhập</h2>
-        <form id="login-form-element">
-            <label for="username">Tên đăng nhập:</label>
-            <input type="text" id="username" name="username" required>
-           
-            <label for="password">Mật khẩu:</label>
-            <input type="password" id="password" name="password" required>
-           
-            <button type="submit">Đăng nhập</button>
-        </form>
-        <div class="extra-links">
-            <a href="/forgot-password">Quên mật khẩu?</a> |
-            <a href="/register">Đăng ký</a>
-        </div>
-    </div>
-   
+
     <!-- Menu chọn chức năng (thư mục) mới -->
-    <div id="menu-container">
+    <div id="menu-container" style="display:block;">
         <h2>Chọn chức năng</h2>
         <button id="btn-quay-video">QUAY VIDEO ĐÓNG HÀNG</button>
         <button id="btn-quet-ma-don">QUÉT MÃ ĐƠN</button>
@@ -180,7 +163,6 @@
     <script>
         const status = document.getElementById('status');
         const reader = document.getElementById('reader');
-        const loginForm = document.getElementById('login-form');
         const menuContainer = document.getElementById('menu-container');
         const qrListContainer = document.getElementById('qr-list-container');
         const qrList = document.getElementById('qr-list');
@@ -199,18 +181,6 @@
         let scannedCodes = [];
         let scannedSet = new Set();
         let currentMode = ''; // Để theo dõi chế độ hiện tại (quay-video hoặc quet-ma-don)
-
-        // Hiển thị form đăng nhập ban đầu
-        loginForm.style.display = 'block';
-
-        // Xử lý submit form đăng nhập
-        document.getElementById('login-form-element').addEventListener('submit', function(e) {
-            e.preventDefault();
-            // Logic đăng nhập (giả sử thành công, bạn có thể thêm AJAX đến backend)
-            loginForm.style.display = 'none';
-            menuContainer.style.display = 'block'; // Hiển thị menu sau đăng nhập
-            status.textContent = 'Chọn chức năng để tiếp tục.';
-        });
 
         // Xử lý chọn menu
         document.getElementById('btn-quay-video').addEventListener('click', function() {
