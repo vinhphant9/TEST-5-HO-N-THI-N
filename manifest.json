@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "QR Video Recorder",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "QRRecorder",
+  "start_url": "/",
+  "theme_color": "#2196f3",
+  "id": "/qr-video-recorder",
+  "description": "Ứng dụng quét mã QR và quay video trực tiếp từ điện thoại."
+}
