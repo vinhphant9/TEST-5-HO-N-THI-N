@@ -145,7 +145,6 @@
         <h2>Chọn chức năng</h2>
         <button id="btn-quay-video">QUAY VIDEO ĐÓNG HÀNG</button>
         <button id="btn-quet-ma-don">QUÉT MÃ ĐƠN</button>
-        <button id="btn-quet-don-hoan">QUÉT ĐƠN HOÀN</button>
     </div>
    
     <!-- Phần scanner và status (dùng chung cho các chức năng) -->
@@ -203,13 +202,6 @@
             qrList.innerHTML = ''; // Xóa danh sách cũ
             startScanner(); // Khởi động scanner cho quét mã đơn
             status.textContent = 'Đang chờ quét QR cho mã đơn...';
-        });
-
-        document.getElementById('btn-quet-don-hoan').addEventListener('click', function() {
-            menuContainer.style.display = 'none';
-            // Placeholder cho QUÉT ĐƠN HOÀN (thêm code thực tế sau)
-            alert('Chức năng QUÉT ĐƠN HOÀN đang được phát triển. Hiện chỉ hiển thị thông báo.');
-            // Ví dụ: Có thể khởi động scanner khác hoặc chức năng riêng
         });
 
         // Các hàm chung
